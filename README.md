@@ -66,4 +66,4 @@
 
 ---
 
-*Repository นี้คือบันทึกการเดินทางสู่การเป็น Full-Stack Developer ที่เข้าใจทั้ง Software และ Hardware อย่างถ่องแท้ ขอบคุณที่ติดตามครับ!* ✨
+*Repository นี้คือบันทึกการเดินทางสู่การเป็น Full-Stack Developer ที่เข้าใจทั้ง Software และ Hardware ขอบคุณที่ติดตามครับ!* ✨
